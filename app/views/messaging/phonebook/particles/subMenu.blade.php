@@ -1,0 +1,2 @@
+{{ link_to_route('messaging.phonebook.index', 'Phonebook', NULL, ['class' => 'btn btn-info']) }}
+{{ link_to_route('messaging.phonebook_category.index', 'Phonebook Category', NULL, ['class' => 'btn btn-info']) }}

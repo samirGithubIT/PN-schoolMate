@@ -1,0 +1,2 @@
+{{ link_to_route('student.fourthsubject.index', 'Fourth Subject Assign', NULL, ['class' => 'btn btn-info']) }}
+{{ link_to_route('student.fourthsubject.create', 'Custom Fourth Subject Assign', NULL, ['class' => 'btn btn-info']) }}

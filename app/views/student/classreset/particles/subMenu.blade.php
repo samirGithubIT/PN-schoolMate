@@ -1,0 +1,2 @@
+{{ link_to_route('student.classreset.index', 'Class Reset', NULL, ['class' => 'btn btn-info']) }}
+{{ link_to_route('student.classreset.create', 'Custom Class Reset', NULL, ['class' => 'btn btn-info']) }}

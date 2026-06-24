@@ -1,0 +1,267 @@
+body {
+	text-align: left;
+}
+
+.para-type-a {
+	font-size: 8px;
+	color: #fff;
+	text-align: center;
+	margin: 7px 0 5px 0;
+}
+
+.para-type-b {
+	font-size: 10px;
+	color: #fff;
+	text-align: center;
+	margin: 3px 0;
+	line-height: 12px;
+}
+
+.title-type-a {
+	font-size: 9px;
+	color: #fff;
+	text-align: center;
+	margin: 0;
+	letter-spacing: 0px;
+	font-family: sans-serif, times, arial;	
+}
+
+.title-type-b {
+	color: #151513;
+	margin-top: 10px;
+	margin-bottom: 8px;
+	text-align: center;
+	font-family: sans-serif, times, arial;	
+	font-size: 9px;	
+}
+
+.title-type-c {
+	text-align: center;
+	font-family: sans-serif, times, arial;	
+	font-size: 9px;
+	margin: 3px 0;
+	color: #fff;
+	padding-top: 13px;
+}
+
+.title-type-d {
+	text-align: center;
+	font-family: sans-serif, times, arial;	
+	font-size: 9px;
+	margin: 3px 0;
+	color: #fff;
+}
+
+div.idcard-container {
+	/*width: 382px;*/
+	width: 550px;
+
+	/*border: 1px solid #000;*/
+	display: block;
+	text-align: left;
+	margin: 0 auto;
+	margin-bottom: 10px;
+}
+
+div.idcard-front {
+	/*width: 190px;*/
+	width: 550px;
+	margin-bottom: 20px;
+	display: block;
+	position: relative;
+}
+
+
+div.front-header {
+	/*width: 190px;*/
+	width: 550px;
+	height: 50px;
+	background: #307fc4;
+	overflow: hidden;
+}
+
+div.logo { display:inline-block;width:80px; padding-left: 40px;
+}
+.logo img{width: 50px; height: 45px;text-align: right;padding-top: 2px; }
+/*img.logo {
+	margin-top: 5px;
+	width: 40px;
+	height: 40px;
+	text-align: right;
+}*/
+
+div.school { display:inline-block;width:350px;
+}
+.school  img{ width: 350px; height: 40px; padding-top: 5px;}
+
+div.front-content {
+	width: 550px;
+	height: 200px;
+	/*background: url('../img/front.png') no-repeat;*/
+	background-color: #eee;
+	overflow: hidden;	
+	text-align: center;
+}
+
+.sphoto { display: inline-block; width:200px; float: right !important; }
+
+
+
+img.photo {
+	border: 2px solid #fff;
+	border-radius: 3px;
+	width: 80px;
+	height: auto;
+	margin-top: 10px;
+	margin-bottom: 2px;
+}
+
+.sinfo { 
+	display: inline-block; 
+	width: 300px; 
+	float: left !important;  
+	margin-left: 20px;
+	padding-left: 20px;
+}
+
+div.info {
+	width: 300px;
+/*	margin-top: 2px;
+	margin-left: 10px;*/
+	/*margin-right: 10px;*/
+	/*background: url('../img/trans-white.png') repeat;*/
+	border-radius: 0px;
+	border-bottom: 1px dotted #000;
+	padding-top: 4px;
+	height: 16px;
+	overflow: hidden;
+	margin:  2px auto;
+}
+
+div.info-b {
+	width: 170px;
+	margin-top: 2px;
+	/*margin-left: 10px;*/
+	margin-right: 10px;
+	/*background: url('../img/trans-white.png') repeat;*/
+	border-radius: 3px;
+	padding-top: 5px;
+	overflow: hidden;	
+	margin:  2px auto;
+}
+
+div.fieldname {
+	color: #5c9fb9;
+	width: 60px;
+	text-align: left;
+	font-size: 8px;
+	display: inline-block;
+	float: left;
+	/*padding-left: 15px;*/
+}
+
+div.fieldvalue {
+	color: #141611;
+	width: 300px;
+	margin-left: 2px;
+	text-align: left;
+	font-size: 9px;
+	display: inline-block;
+	float: left;	
+	font-family: sans-serif, times, arial;	
+}
+
+div.front-footer {
+	/*width: 190px;*/
+	width: 550px;
+	height: 30px;
+	background: #307fc4;
+	overflow: hidden;
+	position: relative;	
+	
+}
+
+img.signature {
+	position: absolute;
+	right: 20px;
+	top: 3px;
+	width: 30px;
+	height: auto;
+}
+
+div.address {
+	/*width: 145px;
+	display: inline-block;
+	color: #fff;
+	font-family: sans-serif, times, arial;	
+	font-size: 9px;
+	text-align: left;	
+	padding-top: 8px;
+	text-align: left;
+	text-indent: 10px;*/
+}
+
+
+/*.singouter { width: 200px; overflow: hidden; }*/
+
+.signature {
+	width: 50px;
+	padding-top: 5px;
+	margin-right: 10px;
+	position: absolute;
+	right: 10px;
+	top: 5px;
+	text-align: center;
+}
+
+p.highest-post {
+	/*color: #000E06;*/
+	color: #fff;
+	font-size: 8px;
+	border-top: 1px solid #000E06;
+	padding-left: 10px;
+	padding-right: 10px;
+	text-align: right;
+	float: right;
+}
+
+
+
+
+
+div.idcard-back {
+	width: 300px;
+	/*width: 190px;*/
+	display: inline-block;
+	margin-left: -2px;
+}
+
+div.back-header {
+	width: 205px;
+	height: 45px;
+	background: #307fc4;
+	overflow: hidden;
+}
+
+div.back-content {
+	width: 205px;
+	height: 187px;
+	background: url('../img/front.png') no-repeat;
+	overflow: hidden;	
+	text-align: center;
+	padding-top: 3px;
+}
+
+div.back-footer {
+	width: 205px;
+	height: 85px;
+	background: #307fc4;
+	overflow: hidden;
+	position: relative;	
+}
+
+.page-break {
+    page-break-after: always;
+}
+h3.title-type-a{ font-size: 16px; line-height: 24px; margin-top: 10px; }
+.signature-img img {}

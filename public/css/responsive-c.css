@@ -1,0 +1,115 @@
+/* Large Layout */
+ul#box-menu li {
+	width: 150px;
+	margin: 10px 1%;
+}	
+
+ul#box-menu li a {	
+	font-size: 120%;
+	line-height: 30px;
+	padding: 15%;	
+}	
+
+ul#box-menu li a i {	
+	font-size: 300%;
+}	
+
+/* Desktop Layout: 992px. */
+@media only screen and (min-width: 992px) and (max-width: 1200px) {
+
+ul#box-menu li {
+	width: 120px;
+	margin: 10px 1%;
+}	
+
+ul#box-menu li a {	
+	font-size: 107%;
+	line-height: 30px;
+	padding: 15%;	
+}	
+
+ul#box-menu li a i {	
+	font-size: 300%;
+}	
+
+}	
+
+/* Tablet Layout: 768px. */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+
+ul#box-menu li {
+	width: 100px;
+	margin: 10px 1%;
+}	
+
+ul#box-menu li a {	
+	font-size: 80%;
+	line-height: 30px;
+	padding: 15%;	
+}	
+
+ul#box-menu li a i {	
+	font-size: 300%;
+}	
+
+}
+
+/* Mini Mobile Layout: 240px. */
+@media only screen and (max-width: 319px) {
+
+ul#box-menu li {
+	width: 100px;
+	margin: 10px 1%;
+}	
+
+ul#box-menu li a {	
+	font-size: 87%;
+	line-height: 30px;
+	padding: 15%;	
+}	
+
+ul#box-menu li a i {	
+	font-size: 300%;
+}	
+
+}
+
+/* Mobile Layout: 320px. */
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+
+ul#box-menu li {
+	width: 100px;
+	margin: 10px 1%;
+}	
+
+ul#box-menu li a {	
+	font-size: 87%;
+	line-height: 30px;
+	padding: 15%;	
+}	
+
+ul#box-menu li a i {	
+	font-size: 300%;
+}	
+
+}
+
+/* Wide Mobile Layout: 480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+
+ul#box-menu li {
+	width: 100px;
+	margin: 10px 1%;
+}	
+
+ul#box-menu li a {	
+	font-size: 87%;
+	line-height: 30px;
+	padding: 15%;	
+}	
+
+ul#box-menu li a i {	
+	font-size: 300%;
+}	
+
+}	

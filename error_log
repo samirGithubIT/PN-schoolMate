@@ -1,0 +1,1 @@
+[21-Jun-2026 09:41:23 Asia/Dhaka] PHP Fatal error:  Allowed memory size of 524288000 bytes exhausted (tried to allocate 22937600 bytes) in /home/easysch2/public_html/app/storage/views/b29ba2291f36b8db2adff945b61094b7 on line 39
